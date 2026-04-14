@@ -1,0 +1,1 @@
+Users can create an account and log in to the system.
